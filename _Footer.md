@@ -1,1 +1,1 @@
-This is an open source project and is made for developers who want to experiment with CSS and HTML. Feel free to contribute or fork the repository on [GitHub](https://github.com/arscslvt/web-terminal)!
+This is an open source project and is made for developers who want to experiment with CSS and HTML. Feel free to contribute 🤝 or fork the repository on [GitHub](https://github.com/arscslvt/web-terminal)! 🧡
